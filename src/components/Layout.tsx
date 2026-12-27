@@ -4,7 +4,16 @@ import { Menu, X } from "lucide-react";
 import { Button, LOGIN, SIGNUP } from "./ui";
 
 const links = [["/", "Home"], ["/about", "About"], ["/services", "Services"], ["/how-it-works", "How it works"], ["/contact", "Contact"]];
-const Logo = () => <Link to="/" className="flex items-center gap-2 font-display text-2xl font-bold"><img src="/favicon.svg" alt="" className="h-8 w-8" />Safarive</Link>;
+const Logo = () => (
+  <Link to="/" className="flex items-center gap-2 font-display text-2xl font-bold">
+    <img
+      src={`${import.meta.env.BASE_URL}favicon.svg`}
+      alt="Safarive"
+      className="h-9 w-9 object-contain"
+    />
+    Safarive
+  </Link>
+);
 
 export function Header() {
   const [open, setOpen] = useState(false);
