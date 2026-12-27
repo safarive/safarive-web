@@ -1,0 +1,1 @@
+export default { content: ["./index.html","./src/**/*.{ts,tsx}"], theme: { extend: { colors: { pine: "#0f3d3e", sea: "#1c6e6a", sun: "#f2b134", mist: "#eef4f3", ink: "#12262b" }, fontFamily: { display: ["\"Bricolage Grotesque\"","system-ui","sans-serif"], sans: ["Figtree","system-ui","sans-serif"] } } }, plugins: [] };
