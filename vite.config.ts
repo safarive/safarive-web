@@ -3,5 +3,6 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   base: "/safarive-web/",
-  plugins: [react()],
+  plugins: [react()]
 });
+
