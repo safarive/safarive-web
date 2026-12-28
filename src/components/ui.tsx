@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 
-export const SIGNUP = "https://safarive.com/signup";
-export const LOGIN = "https://safarive.com/login";
+export const SIGNUP = "ttps://safarive.github.io/safarive-platform/#/signup";
+export const LOGIN = "https://safarive.github.io/safarive-platform/#/login";
 const styles = { sun: "bg-sun text-ink hover:brightness-105", pine: "bg-pine text-white hover:bg-sea", light: "border border-white/70 text-white hover:bg-white/10" };
 
 export function Button({ to, children, variant = "sun" }: { to: string; children: ReactNode; variant?: keyof typeof styles }) {
